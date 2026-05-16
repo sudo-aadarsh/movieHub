@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #e50914; /* Netflix Red */
+  --color-netflix-black: #141414;
+  --color-netflix-dark: #181818;
+}
+
+:root {
+  background-color: #141414;
+  color: #fff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar for Rows */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.movie-row-scroll {
+  display: flex;
+  overflow-x: scroll;
+  padding: 20px 0;
+  scroll-behavior: smooth;
+}
+
+.movie-row-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.movie-row-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.movie-row-scroll::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 10px;
+}
